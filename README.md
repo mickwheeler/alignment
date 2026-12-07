@@ -11,7 +11,7 @@
 | **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-governance.md) |
 | **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-profiles.md) |
 | **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification v11.4 (`covenant-technical.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-technical.md) |
-| **Run standalone exploit & defense demonstrations (Python 3 stdlib)** | Executable Harnesses (`examples/`)](https://github.com/mickwheeler/alignment/blob/main/examples) |
+| **Run standalone exploit & defense demonstrations (Python 3 stdlib)** | Executable Harnesses (`examples/`)](https://github.com/mickwheeler/alignment/tree/main/Examples) |
 | **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare.md) |
 | **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine.py`)](https://github.com/mickwheeler/alignment/blob/main/simulation_engine.py) |
 
