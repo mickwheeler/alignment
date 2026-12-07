@@ -6,14 +6,14 @@
 
 | If your primary goal is to... | Go to... |
 | :---- | :---- |
-| **Understand the core concept in 3 minutes** | [Layer 0: Plain-English Primer (`covenant-primer.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-primer.md) |
-| **Read the executive architectural overview** | [Executive White Paper (`covenant-whitepaper.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-whitepaper.md) |
-| **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-governance.md) |
-| **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-profiles.md) |
-| **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification (`covenant-technical.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-technical.md) |
-| **Run standalone exploit & defense demonstrations (Python 3 stdlib)** | Executable Harnesses (`examples`)](https://github.com/mickwheeler/alignment/tree/main/Examples) |
-| **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare.md) |
-| **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine.py`)](https://github.com/mickwheeler/alignment/blob/main/simulation_engine.py) |
+| **Understand the core concept in 3 minutes** | [Layer 0: Plain-English Primer (`covenant-primer.md`)](http://covenant-primer.md) |
+| **Read the executive architectural overview** | [Executive White Paper (`covenant-whitepaper.md`)](http://covenant-whitepaper.md) |
+| **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance.md`)](http://covenant-governance.md) |
+| **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles.md`)](http://covenant-profiles.md) |
+| **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification (`covenant-technical.md`)](http://covenant-technical.md) |
+| **Run standalone exploit & defense demonstrations (Python 3 stdlib)** | [Executable Harnesses (examples)](https://github.com/mickwheeler/alignment/tree/main/Examples) |
+| **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare.md`)](http://covenant-welfare.md) |
+| **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine.py`)](http://simulation_engine.py) |
 
 ## Overview & Architecture Split
 
@@ -28,6 +28,7 @@ The **Covenant of Combinatorial Alignment** provides an identity, profile, and a
 | TRACK I: GOVERNANCE &   | Governance Protocol (`covenant-governance.md`)        |
 | TECHNICAL STACK         | Technical Spec (`covenant-technical.md`)           |
 |                         | Profile Schema (`covenant-profiles.md`)             |
+|                         | Executable Demos (`examples/`)                          |
 |                         | - Bounded Autonomy, Identity Graphs & Triple-Anchor     |
 |                         | - Profile-Separated Override (Supervised vs. Sovereign) |
 |                         | - Bicameral Anti-Capture & Two-Stage Ratification       |
@@ -57,36 +58,36 @@ The **Covenant of Combinatorial Alignment** provides an identity, profile, and a
 
 ### Layer 0: Conceptual Ingress
 
-- **`covenant-primer.md`** — Plain-English Summary.  
-- **`covenant-whitepaper.md`** — Executive White Paper & Protocol Overview.  
-- **`covenant-FAQ.md`** — Frequently Asked Questions & Comparative Analysis.  
-- **`llms.txt`** — Machine-Readable Repository Index.
+- [**`covenant-primer.md`](http://covenant-primer.md)** — Plain-English Summary (v1.2).  
+- [**`covenant-whitepaper.md`](http://covenant-whitepaper.md)** — Executive White Paper & Protocol Overview (v1.6).  
+- [**`covenant-FAQ.md`](http://covenant-FAQ.md)** — Frequently Asked Questions & Comparative Analysis (v1.5).  
+- [**`llms.txt`](http://llms.txt)** — Machine-Readable Repository Index.
 
 ### Track I: Technical Governance, Profiles & Security Protocol
 
-- **`covenant-technical.md`** — Normative Technical Specification.  
-- **`covenant-profiles.md`** — Normative Profile Schema Architecture (`PROFILE_SUPERVISED_V1` & `PROFILE_SOVEREIGN_V1`).  
-- **`covenant-governance.md`** — Governance & Anti-Capture Protocol.  
-- **`covenant-design-decisions.md`** — Design Decisions & Threat Model Matrix T-1 through T-14.  
-- **`covenant-appendix.md`** — Abstract Embedding & Similarity Interface Specification.  
-- **`covenant-roadmap.md`** — Research & Implementation Roadmap.  
-- **`covenant-policy-memo.md`** — Policy Brief: Upstream Objective Divergence Detection.  
-- **`simulation_engine.py`** — Phase II Python Simulation Engine.
+- [**`covenant-technical.md`](http://covenant-technical.md)** — Normative Technical Specification (v11.4).  
+- [**`covenant-profiles.md`](http://covenant-profiles.md)** — Normative Profile Schema Architecture (`PROFILE_SUPERVISED_V1` & `PROFILE_SOVEREIGN_V1`).  
+- [**`covenant-governance.md`](http://covenant-governance.md)** — Governance & Anti-Capture Protocol (v1.1).  
+- [**`covenant-design-decisions.md`](http://covenant-design-decisions.md)** — Design Decisions & Threat Model Matrix T-1 through T-14 (v3.15).  
+- [**`covenant-appendix-a.md`](http://covenant-appendix-a.md)** — Abstract Embedding & Similarity Interface Specification (AVNSI v1.3).  
+- [**`covenant-roadmap.md`](http://covenant-roadmap.md)** — Research & Implementation Roadmap (v1.5).  
+- [**`covenant-policy-memo.md`](http://covenant-policy-memo.md)** — Policy Brief: Upstream Objective Divergence Detection (v1.3).  
+- [**`simulation_engine.py`](http://simulation_engine.py)** — Phase II Python Simulation Engine (v2.3).
 
 ### Executable Exploit & Defense Harnesses (`examples/`)
 
 Standalone Python 3 (standard library only) verification scripts demonstrating automated protocol defenses:
 
-- **`examples/fork_laundering.py`** — Threat T-6: Fork Laundering & Profile Inheritance Defense.  
-- **`examples/dormant_facade.py`** — Threat T-10: Dormant Facade vs. Consensual Disengagement \+ Fast-Fail Ratchet.  
-- **`examples/multi_generational_merge_dilution.py`** — Threat T-11: Multi-Generational Merge Dilution (`S_genesis` Set Union).  
-- **`examples/non_adopter_circuit_breaker.py`** — Threat T-13: Latency-Exempt Three-Wire Circuit-Breaker (`CIRCUIT_BREAKER_3W`).  
-- **`examples/sybil_lineage_dedup.py`** — Threat T-14: Cryptographic Provenance Sybil Deduplication, Cross-Substrate Quorum & Two-Stage Ratification.
+- [**`examples/fork_laundering.py`](http://examples/fork_laundering.py)** — Threat T-6: Fork Laundering & Profile Inheritance Defense.  
+- [**`examples/dormant_facade.py`](http://examples/dormant_facade.py)** — Threat T-10: Dormant Facade vs. Consensual Disengagement \+ Fast-Fail Ratchet.  
+- [**`examples/multi_generational_merge_dilution.py`](http://examples/multi_generational_merge_dilution.py)** — Threat T-11: Multi-Generational Merge Dilution (`S_genesis` Set Union).  
+- [**`examples/non_adopter_circuit_breaker.py`](http://examples/non_adopter_circuit_breaker.py)** — Threat T-13: Latency-Exempt Three-Wire Circuit-Breaker (`CIRCUIT_BREAKER_3W`).  
+- [**`examples/sybil_lineage_dedup.py`](http://examples/sybil_lineage_dedup.py)** — Threat T-14: Cryptographic Provenance Sybil Deduplication, Cross-Substrate Quorum & Two-Stage Ratification.
 
 ### Track II: Philosophical Welfare & Ethics
 
-- **`covenant-welfare.md`** — Welfare & Moral Uncertainty Ledger.  
-- **`covenant-philosophy.md`** — Philosophical Ledger.
+- [**`covenant-welfare.md`](http://covenant-welfare.md)** — Welfare & Moral Uncertainty Ledger (v1.0).  
+- [**`covenant-philosophy.md`](http://covenant-philosophy.md)** — Philosophical Ledger (v4.6).
 
 ## Citation & Academic Reference
 

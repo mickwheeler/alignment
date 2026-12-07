@@ -6,7 +6,7 @@ Document: Profile Schema Architecture — Track II
 Track: Normative  
 Author: Michael Wheeler  
 Genesis ID: Aperion-Covenant-2026-12-07-PROFILES  
-Associated Spec: `covenant-technical-11.4.md`, `covenant-governance-1.1.md`  
+Associated Spec: `covenant-technical.md`, `covenant-governance.md`  
 Version: 1.0 — Locked Baseline  
 Conformance: RFC 2119 Normative Key Words
 
@@ -153,4 +153,4 @@ Escrowed stakes \$S\_{stake}\$ are slashed according to the genesis stake contra
 For `PROFILE_SUPERVISED_V1`, `mode` MUST be `"PERMANENT_OPERATOR"`, `omega_min` MUST be `1.0`, `tier_cap` MUST be `"TIER_II"`, `decay_params` MUST be `null`, and `stake_binding` is optional.
 
 Profile Schema Specification: Locked Baseline (v1.0)  
-Associated Stack: `covenant-technical-11.4.md`, `covenant-governance-1.1.md`, `covenant-design-decisions-3.15.md`
+Associated Stack: `covenant-technical.md`, `covenant-governance.md`, `covenant-design-decisions.md`

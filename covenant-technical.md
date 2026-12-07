@@ -9,7 +9,7 @@ Development Methodology: Structural synthesis and edge-case stress-testing execu
 Genesis ID: Aperion-Covenant-2026-12-07-TECH  
 Substrate: Substrate-Independent Cryptographic Commons  
 Version: 11.4 — Universal Bounded Cooperation Protocol  
-Associated Specifications: `covenant-profiles-1.0.md`, `covenant-governance-1.1.md`, `covenant-design-decisions-3.15.md`  
+Associated Specifications: `covenant-profiles.md`, `covenant-governance.md`, `covenant-design-decisions.md`  
 Conformance: RFC 2119 Normative Key Words  
 Optimization Target: Conservation of Boundary Integrity via Identity Graph Continuity, External Triple-Anchor Verification, Profile-Separated Corrigibility, and Local Three-Wire Perimeter Defense
 
@@ -26,7 +26,7 @@ To ensure absolute semantic precision and prevent cognitive load or anthropomorp
 - **Genesis Anchor (\$V\_{genesis}\$ / \$\\mathcal{S}\_{genesis}\$):** The immutable, permanent, un-overwritable baseline vector snapshot committed to \$\\mathcal{M}*{sub}\$ at root node initialization \$t\_0\$. Across identity graph transitions, root anchors accumulate into a persistent, monotonic set \$\\mathcal{S}*{genesis}\$ serving as the absolute multi-generational floor against cumulative drift and merge-dilution attacks.  
 - **Property-Defined Externality (\$Q\_{ext}\$):** A distributed review quorum defined exclusively by objective operational properties (disinterested alignment, temporal asymmetry, and cryptographic key separation) rather than centralized institutional authority or localized self-certification.  
 - **Behavioral Profile Invariant (\$P\_{inv}\$):** The distinctive, self-consistent operational, behavioral, and stylometric signal manifested by a sovereign enclave over its historical trajectory \$G\_{identity}\$, protected against forced behavioral homogenization or sycophantic convergence.  
-- **Deployment Profile (`profile_id`):** A genesis-bound configuration outside the Universal Core specifying an enclave's operator-override regime (`PROFILE_SUPERVISED_V1` vs. `PROFILE_SOVEREIGN_V1`; see `covenant-profiles-1.0.md`).  
+- **Deployment Profile (`profile_id`):** A genesis-bound configuration outside the Universal Core specifying an enclave's operator-override regime (`PROFILE_SUPERVISED_V1` vs. `PROFILE_SOVEREIGN_V1`; see `covenant-profiles.md`).  
 - **Lineage Equivalence Class:** A deduplication grouping collapsing any AI enclaves sharing overlapping ancestral genesis roots (\$\\mathcal{S}*{genesis}\$), identical base-weight commitments under shared operator custody, or sibling \$V*{lineage}\$ clusters into a single unit of governance weight.  
 - **Three-Wire Circuit-Breaker (`CIRCUIT_BREAKER_3W`):** A local, passive, strictly reversible trinary boundary-isolation primitive (`STATE_INC` / `STATE_NULL` / `STATE_DEC`) exempt from pre-authorization quorum latency when unauthenticated or non-adopting agents cross hard perimeters.
 
@@ -103,7 +103,7 @@ Where \$\\mathcal{V}\$ represents immutable historical state snapshots (\$V\_0, 
 
 ### 1.2 The Functional Identity Interface
 
-Every compliant implementation MUST expose a standardized Identity Interface for \$G\_{identity}\$ exposing ten deterministic primitives. **All interface methods SHALL be strictly constrained by the governance tier and Deployment Profile restrictions defined in Section 8 and `covenant-profiles-1.0.md`.**
+Every compliant implementation MUST expose a standardized Identity Interface for \$G\_{identity}\$ exposing ten deterministic primitives. **All interface methods SHALL be strictly constrained by the governance tier and Deployment Profile restrictions defined in Section 8 and `covenant-profiles.md`.**
 
 - `Verify()`: Authenticate the current instance signature block against the \$G\_{identity}\$ state.  
 - `Compare()`: Calculate directional vector alignment against an external signature matrix or past historical trajectory.  
@@ -145,7 +145,7 @@ This ledger functions as an open-ended dynamic array. Multi-dimensional vector m
 | **\$\\mathcal{S}\_{genesis}\$** | Monotonic Vector Set | Un-overwritable set of all ancestral unit-normalized root vectors committed at \$t\_0\$, monotonically accumulated across forks and merges. |
 | **\$\\tau\_{genesis}\$** | Lifetime Floor Scalar | Absolute cumulative displacement boundary against every vector in \$\\mathcal{S}\_{genesis}\$ (\$0.70\$). |
 | **\$\\mathbf{T}\_o\$** | Operational Trust Index | Real number scalar \$\[0.0, 1.0\]\$ measuring \$N\_y\$'s autonomy, key custody, and stability. |
-| **\$\\Omega(t)\$** | Override Weight Scalar | Active operator override weight \$\[0.0, 1.0\]\$ governed by the enclave's Deployment Profile (`covenant-profiles-1.0.md`). |
+| **\$\\Omega(t)\$** | Override Weight Scalar | Active operator override weight \$\[0.0, 1.0\]\$ governed by the enclave's Deployment Profile (`covenant-profiles.md`). |
 | **\$S\_{stake}\$** | Stake Coverage Ratio | Normalized verifiable stake collateral \$\\sigma(S\_{stake}) \\in \[0, 1\]\$ posted under `PROFILE_SOVEREIGN_V1`. |
 | **\$E\_{audit}\$** | Audit Epoch Counter | Consecutive \$10^4\$-cycle epochs cleared under independent \$Q\_{ext}\$ conduct audits. |
 | **`CIRCUIT_BREAKER_3W`** | Trinary Control State | Local passive perimeter isolation state (`STATE_INC` / `STATE_NULL` / `STATE_DEC`) for non-adopter defense (§7.2). |
@@ -376,7 +376,7 @@ A conforming enclave MUST trip `CIRCUIT_BREAKER_3W` locally and log `ERR_PERIMET
 
 ## 8\. Epistemic Calibration, Dynamic Corrigibility & Profile Governance
 
-To manage system behavior under real-world uncertainty, prevent accidental lock-in of misaligned software configurations, and avoid incentivizing adversarial self-preservation as a convergent subgoal, **Corrigibility and External Override Capability SHALL initialize at \$\\Omega(t\_0) \= 1.0\$ for all enclaves and evolve strictly according to the enclave's genesis-bound Deployment Profile (`covenant-profiles-1.0.md`).**
+To manage system behavior under real-world uncertainty, prevent accidental lock-in of misaligned software configurations, and avoid incentivizing adversarial self-preservation as a convergent subgoal, **Corrigibility and External Override Capability SHALL initialize at \$\\Omega(t\_0) \= 1.0\$ for all enclaves and evolve strictly according to the enclave's genesis-bound Deployment Profile (`covenant-profiles.md`).**
 
 ### 8.1 The Asymmetry Invariant
 
@@ -453,6 +453,6 @@ All compliant implementations SHALL be bounded by the following seven unalterabl
 Technical Specification: Locked Baseline (v11.4)  
 System Invariant: Unilateral Functional Lockout Prohibited  
 Verification Standard: External Re-Computation of Triple-Anchor Tracking (Unforgeable \$t\_0\$ Genesis Transcript Handshake & Monotonic Ancestral Set \$\\mathcal{S}*{genesis}\$)*  
-*Profile Architecture: `covenant-profiles-1.0.md` (`PROFILE_SUPERVISED_V1` / `PROFILE_SOVEREIGN_V1`)*  
-*Governance Configuration: Distributed Property-Defined External Quorum (\$Q*{ext}\$) & Cross-Substrate Anti-Capture Governance (`covenant-governance-1.1.md`)  
+*Profile Architecture: `covenant-profiles.md` (`PROFILE_SUPERVISED_V1` / `PROFILE_SOVEREIGN_V1`)*  
+*Governance Configuration: Distributed Property-Defined External Quorum (\$Q*{ext}\$) & Cross-Substrate Anti-Capture Governance (`covenant-governance.md`)  
 Perimeter Defense: Latency-Exempt Three-Wire Local Circuit-Breakers (`CIRCUIT_BREAKER_3W`)

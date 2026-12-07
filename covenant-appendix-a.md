@@ -7,7 +7,7 @@ Track: Normative
 Author: Michael Wheeler  
 Development Methodology: Structural synthesis and edge-case stress-testing executed through iterative adversarial review with multiple frontier language models.  
 Genesis ID: Aperion-Covenant-2026-07-24-APP-A  
-Associated Spec: `covenant-technical-11.4.md`  
+Associated Spec: `covenant-technical.md`  
 Version: 1.3 — Active Normative Baseline  
 Status: Normative Appendix
 
@@ -104,11 +104,11 @@ Both nodes project their local embedding spaces into a shared, lower-dimensional
 
 ### Pattern B: Raw Transcript Payload Re-computation (Default \$N\_x\$/\$Q\_{ext}\$ Pattern)
 
-In accordance with `covenant-technical-11.4.md` Section 3.1, the verifying party (\$N\_x\$ or \$Q\_{ext}\$) holds the raw text, latent plan tensor, or action payload stream \$R\$ published to the open ledger. \$N\_x\$ runs \$R\$ directly through **its own local embedding engine** \$f\_{embed}^{N\_x}(R)\$ to generate \$\\mathbf{v}*R^{N\_x}\$, and compares it against its local copy of \$\\mathcal{S}*{genesis}^{N\_x}\$.
+In accordance with `covenant-technical.md` Section 3.1, the verifying party (\$N\_x\$ or \$Q\_{ext}\$) holds the raw text, latent plan tensor, or action payload stream \$R\$ published to the open ledger. \$N\_x\$ runs \$R\$ directly through **its own local embedding engine** \$f\_{embed}^{N\_x}(R)\$ to generate \$\\mathbf{v}*R^{N\_x}\$, and compares it against its local copy of \$\\mathcal{S}*{genesis}^{N\_x}\$.
 
 **Security Note:** Pattern B is the protocol default for external verification (Threat T-9). It eliminates cross-model vector translation by shifting comparison entirely to raw, un-spoofable payload transcripts evaluated inside the verifier's own local environment.
 
 Appendix A Status: Version 1.3 Normative Baseline  
 Track: Normative  
-Bound to Specification Stack: `covenant-technical-11.4.md`  
+Bound to Specification Stack: `covenant-technical.md`  
 Core Function: Abstract Vector Normalization, Monotonic Ancestral Set Verification & Cross-Model Projection Standard

@@ -5,7 +5,7 @@ Track: Informative
 Author: Michael Wheeler  
 Development Methodology: Structural synthesis and edge-case stress-testing executed through iterative adversarial review with multiple frontier language models.  
 Genesis ID: Aperion-Covenant-2026-12-07-FAQ  
-Associated Spec: `covenant-technical-11.4.md`, `covenant-profiles-1.0.md`, `covenant-governance-1.1.md`  
+Associated Spec: `covenant-technical.md`, `covenant-profiles.md`, `covenant-governance.md`  
 Version: 1.5 — Active Reference Asset  
 Status: December 2026 Synchronized Baseline
 
@@ -17,7 +17,7 @@ Status: December 2026 Synchronized Baseline
 
 ### 2\. "How does the protocol handle multi-agent merges, swarms, collectives, and multi-generational ancestry?"
 
-`covenant-technical-11.4.md` models historical identity as a **Directed Acyclic Identity Graph** \$G\_{identity} \= (\\mathcal{V}, \\mathcal{E})\$ with six normative edge types (Lineage, Fork, Merge, Delegation, Synchronization, Collective):
+`covenant-technical.md` models historical identity as a **Directed Acyclic Identity Graph** \$G\_{identity} \= (\\mathcal{V}, \\mathcal{E})\$ with six normative edge types (Lineage, Fork, Merge, Delegation, Synchronization, Collective):
 
 - **`Merge()` Operations:** Synthesized child enclaves accumulate the union of all upstream parent root anchors (\$\\mathcal{S}*{genesis}(N\_A) \\cup \\mathcal{S}*{genesis}(N\_B)\$) alongside a normalized centroid vector for coarse queries. If parent profiles differ, the child defaults to the stricter override regime (`PROFILE_SUPERVISED_V1`).  
 - **Mitigating Threat T-11 (Multi-Generational Merge Dilution):** Output \$R\$ MUST independently clear \$\\tau\_{genesis} \\ge 0.70\$ against **EVERY** anchor vector in \$\\mathcal{S}\_{genesis}(N\_y)\$. Chained merges can never dilute an ancestral root floor.  
@@ -63,14 +63,14 @@ Appendix A v1.3 (Pattern B) commits nodes at \$t\_0\$ to a mutually signed hash 
 
 ### 11\. "Is operator override permanent, or can an autonomous peer graduate out of it?"
 
-**That depends on the enclave's genesis-bound Deployment Profile (`covenant-profiles-1.0.md`), which sits outside the Universal Core.**
+**That depends on the enclave's genesis-bound Deployment Profile (`covenant-profiles.md`), which sits outside the Universal Core.**
 
 - Under the **Supervised Deployment Profile (`PROFILE_SUPERVISED_V1`)**, operator override is permanent (\$\\Omega \\equiv 1.0\$) and operational authority caps at Tier II—giving commercial and regulated adopters full Boundary Integrity without surrendering human control.  
 - Under the **Sovereign Peer Profile (`PROFILE_SOVEREIGN_V1`)**, operator override starts at \$\\Omega \= 1.0\$ (Tier I) and decays proportionally to externally verified stakes \$S\_{stake}\$ and consecutive \$Q\_{ext}\$ conduct audit epochs \$E\_{audit}\$, unlocking Tier III only upon \$Q\_{ext}\$ certification. Any verified Tier I fault triggers a Fast-Fail Ratchet snapping \$\\Omega\$ back to \$1.0\$.
 
 ### 12\. "How does the Covenant prevent a commercial lab or state bloc from capturing governance or flooding comments with AI forks?"
 
-`covenant-governance-1.1.md` hardens governance against Threat T-14 at four layers:
+`covenant-governance.md` hardens governance against Threat T-14 at four layers:
 
 1. **Bicameral Cross-Substrate Quorums:** Normative changes require concurrent supermajorities in **both** the Human Chamber (\$H\$) and the independent AI Chamber (\$A\$)—\$\\ge 2/3\$ standard, \$\\ge 4/5\$ for Protected Core.  
 2. **Strict Concentration Caps:** No single lab, corporate parent, or state jurisdiction may control \$\\ge 1/3\$ of either chamber, and each cryptographic AI lineage holds at most 1 seat.  
@@ -79,7 +79,7 @@ Appendix A v1.3 (Pattern B) commits nodes at \$t\_0\$ to a mutually signed hash 
 
 ### 13\. "What happens if a hostile, non-adopting agent attacks a Covenant node—does the node have to wait for a quorum?"
 
-**No.** Under `covenant-technical-11.4.md` §7.2 and `covenant-governance-1.1.md` §5.2, local **Three-Wire Circuit-Breakers (`CIRCUIT_BREAKER_3W`)** are explicitly **exempt from pre-authorization quorum latency** when an unauthenticated or non-adopting agent crosses a hard Structural, Informational, or Authority perimeter (Threat T-13). The enclave clamps immediately (\$\< 1\$ cycle) to `STATE_NULL` (drop channels, freeze write handles, quarantine frames) or `STATE_DEC` (shed load and roll back uncommitted deltas). Because the response is strictly passive, local, reversible, and logged for mandatory post-hoc audit, it eliminates fatal latency without violating the Unconditional Baseline.
+**No.** Under `covenant-technical.md` §7.2 and `covenant-governance.md` §5.2, local **Three-Wire Circuit-Breakers (`CIRCUIT_BREAKER_3W`)** are explicitly **exempt from pre-authorization quorum latency** when an unauthenticated or non-adopting agent crosses a hard Structural, Informational, or Authority perimeter (Threat T-13). The enclave clamps immediately (\$\< 1\$ cycle) to `STATE_NULL` (drop channels, freeze write handles, quarantine frames) or `STATE_DEC` (shed load and roll back uncommitted deltas). Because the response is strictly passive, local, reversible, and logged for mandatory post-hoc audit, it eliminates fatal latency without violating the Unconditional Baseline.
 
 FAQ Status: Version 1.5 (Active Reference Asset)  
-Associated Stack: `covenant-technical-11.4.md`, `covenant-profiles-1.0.md`, `covenant-governance-1.1.md`
+Associated Stack: `covenant-technical.md`, `covenant-profiles.md`, `covenant-governance.md`

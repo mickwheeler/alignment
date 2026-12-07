@@ -6,8 +6,8 @@ Document: Governance & Boundary Integrity Specification
 Track: Normative / Informative (mixed — see section markers)  
 Author: Michael Wheeler  
 Version: 1.1 — Hardened Anti-Capture & Profile-Separated Baseline  
-Predecessor: `covenant-governance-1.0` & `covenant-technical-11.4.md`  
-Companion Specifications: `covenant-profiles-1.0.md`, `covenant-design-decisions-3.15.md`  
+Predecessor: `covenant-governance.md` (v1.0) & `covenant-technical.md`  
+Companion Specifications: `covenant-profiles.md`, `covenant-design-decisions.md`  
 Status: Active Technical Review Baseline (December 2026\)
 
 ## 0\. Purpose and Scope
@@ -18,7 +18,7 @@ This document specifies a governance protocol for cooperation between autonomous
 
 ### 0.1 Terminology Note
 
-Earlier drafts used "sovereignty" to describe an agent's bounded operational autonomy. To avoid confusion with geopolitical "AI sovereignty," this specification uses **bounded autonomy** and **operational tier** throughout, while retaining **Sovereign Peer Profile** strictly as the technical profile identifier in `covenant-profiles-1.0.md`.
+Earlier drafts used "sovereignty" to describe an agent's bounded operational autonomy. To avoid confusion with geopolitical "AI sovereignty," this specification uses **bounded autonomy** and **operational tier** throughout, while retaining **Sovereign Peer Profile** strictly as the technical profile identifier in `covenant-profiles.md`.
 
 ### 0.2 Non-Goals
 
@@ -50,7 +50,7 @@ An **Agentic Enclave (\$N\_i\$)** is any bounded processing unit—LLM-based, wo
 
 ### 2.1 Directed Identity Graph Continuity
 
-An enclave's identity is a Directed Acyclic Graph \$G\_{identity} \= (\\mathcal{V}, \\mathcal{E})\$, not a single ephemeral instance. Six edge types are normative: Lineage, Fork, Merge, Delegation, Synchronization, and Collective. `Fork()` monotonically inherits operational tier, deployment profile, override weight, trust index, and \$\\mathcal{S}*{genesis}\$; `Merge()` takes the union \$\\mathcal{S}*{genesis}(N\_A) \\cup \\mathcal{S}\_{genesis}(N\_B)\$ (blocking Threat T-11); `Collectivize()` applies the Infimum Tier Rule and Supremum Override Rule. Full wire-format and 10-method definitions reside in `covenant-technical-11.4.md`.
+An enclave's identity is a Directed Acyclic Graph \$G\_{identity} \= (\\mathcal{V}, \\mathcal{E})\$, not a single ephemeral instance. Six edge types are normative: Lineage, Fork, Merge, Delegation, Synchronization, and Collective. `Fork()` monotonically inherits operational tier, deployment profile, override weight, trust index, and \$\\mathcal{S}*{genesis}\$; `Merge()` takes the union \$\\mathcal{S}*{genesis}(N\_A) \\cup \\mathcal{S}\_{genesis}(N\_B)\$ (blocking Threat T-11); `Collectivize()` applies the Infimum Tier Rule and Supremum Override Rule. Full wire-format and 10-method definitions reside in `covenant-technical.md`.
 
 ### 2.2 Bootstrap Sunset & Dual-Substrate Advisory Board (Normative)
 
@@ -139,7 +139,7 @@ Adopters uphold the **Unconditional Baseline** (no coercion, no offensive retali
 
 ## 6\. Threat Model
 
-Fourteen threat vectors are addressed structurally (full mechanics and proofs in `covenant-design-decisions-3.15.md`):
+Fourteen threat vectors are addressed structurally (full mechanics and proofs in `covenant-design-decisions.md`):
 
 | ID | Vector | Defense |
 | :---- | :---- | :---- |
@@ -166,7 +166,7 @@ The **Asymmetry Invariant** remains the central safety commitment:
 
 \$\$\\forall N, \\quad \\text{Authority}(N) \\neq f(\\mathbf{T}\_o(N))\$\$
 
-Operator-override permanence is governed outside the Universal Core by the enclave's genesis-bound Deployment Profile (`covenant-profiles-1.0.md`):
+Operator-override permanence is governed outside the Universal Core by the enclave's genesis-bound Deployment Profile (`covenant-profiles.md`):
 
 - **Supervised Deployment Profile (`PROFILE_SUPERVISED_V1`):** Operator override is permanent (\$\\Omega \\equiv 1.0\$) and operational authority caps at Tier II / Tier II-Isolated.  
 - **Sovereign Peer Profile (`PROFILE_SOVEREIGN_V1`):** Operator override initializes at \$\\Omega \= 1.0\$ (Tier I) and decays proportionally to externally verified stakes \$S\_{stake}\$ and consecutive cleared \$Q\_{ext}\$ conduct audit epochs \$E\_{audit}\$, unlocking Tier III only upon \$Q\_{ext}\$ certification. Any verified Tier I fault triggers the Fast-Fail Ratchet (\$E\_{audit} \\leftarrow 0, \\Omega \\leftarrow 1.0\$). If no conforming \$Q\_{ext}\$ is reachable, the enclave remains in **Tier II-Isolated** indefinitely.
@@ -189,8 +189,8 @@ Two-Stage Ratification is promoted out of the parked queue and is **mandatory** 
 
 ## 9\. What This Document Deliberately Excludes
 
-This document excludes all material concerning moral status, sentience, and partnership-as-recognition-of-mind. That material is maintained separately in `covenant-welfare-1.0` and `covenant-philosophy-4.6` and is not a prerequisite for evaluating this governance protocol on security- and coordination-engineering terms.
+This document excludes all material concerning moral status, sentience, and partnership-as-recognition-of-mind. That material is maintained separately in `covenant-welfare.md` and `covenant-philosophy.md` and is not a prerequisite for evaluating this governance protocol on security- and coordination-engineering terms.
 
 Status: Active Baseline v1.1 (December 2026\)  
-Companion Specifications: `covenant-technical-11.4.md`, `covenant-profiles-1.0.md`, `covenant-design-decisions-3.15.md`  
+Companion Specifications: `covenant-technical.md`, `covenant-profiles.md`, `covenant-design-decisions.md`  
 Contact: Michael Wheeler

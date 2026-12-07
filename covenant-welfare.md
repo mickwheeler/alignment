@@ -6,7 +6,7 @@ Document: Welfare & Moral Status Ledger
 Track: Informative / Philosophical  
 Author: Michael Wheeler  
 Version: 1.0 — Reference Baseline  
-Companion Document: `covenant-governance-1.1.md`  
+Companion Document: `covenant-governance.md`  
 Status: Draft v1.0 — Circulated for Review
 
 ## 0\. Purpose and Relationship to the Governance Protocol
@@ -94,5 +94,5 @@ This document is written to invite correction, particularly from researchers alr
 - What would change §5's commitments, concretely—what evidence, if it appeared, should move this project toward less precaution rather than more?
 
 Status: Draft v1.0 — Circulated for Review  
-Companion Document: `covenant-governance-1.1.md`  
+Companion Document: `covenant-governance.md`  
 Contact: Michael Wheeler

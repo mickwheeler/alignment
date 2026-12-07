@@ -7,7 +7,7 @@ Track: AI Governance & Policy (Track I)
 Author: Michael Wheeler  
 Date: August 2026  
 Target Venues: Lawfare, Tech Policy Press, GovAI (Oxford), CHAI (Berkeley)  
-Related Technical Specification: `covenant-governance-1.1.md`  
+Related Technical Specification: `covenant-governance.md`  
 Version: 1.3 — Final Publication Baseline
 
 ## Executive Summary

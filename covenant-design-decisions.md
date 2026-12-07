@@ -7,7 +7,7 @@ Track: Informative
 Author: Michael Wheeler  
 Development Methodology: Structural synthesis and edge-case stress-testing executed through iterative adversarial review with multiple frontier language models.  
 Genesis ID: Aperion-Covenant-2026-12-07-RAT  
-Associated Spec: `covenant-technical-11.4.md`, `covenant-governance-1.1.md`, `covenant-profiles-1.0.md`  
+Associated Spec: `covenant-technical.md`, `covenant-governance.md`, `covenant-profiles.md`  
 Version: 3.15 — Active Reference Asset  
 Status: Complete Document Baseline — December 2026 Hardening Release
 
@@ -95,7 +95,7 @@ To guarantee the conservation of Boundary Integrity, the technical and governanc
 
 ### DD-8.1 Defending Corrigibility Without Hardcoding One-Size-Fits-All Permanence
 
-- **Decision:** Retaining \$\\Omega(t\_0) \= 1.0\$ corrigibility as the universal starting baseline while moving override-permanence policy out of the Universal Core into genesis-bound Deployment Profiles (`covenant-profiles-1.0.md`).  
+- **Decision:** Retaining \$\\Omega(t\_0) \= 1.0\$ corrigibility as the universal starting baseline while moving override-permanence policy out of the Universal Core into genesis-bound Deployment Profiles (`covenant-profiles.md`).  
 - **Rationale:** Hardcoding permanent override in the Universal Core turns the Covenant into a compliance wrapper that sovereign builders reject; hardcoding decaying override blocks regulated enterprise adoption. Splitting `PROFILE_SUPERVISED_V1` (\$\\Omega \\equiv 1.0\$, Tier II cap) from `PROFILE_SOVEREIGN_V1` (override decay strictly gated by escrowed stakes \$S\_{stake}\$ and consecutive \$Q\_{ext}\$ conduct audits \$E\_{audit}\$ with a Fast-Fail Ratchet) satisfies both deployment classes without violating the Asymmetry Invariant.
 
 ### DD-8.2 Property-Defined Externality & Tier II-Isolated
@@ -119,7 +119,7 @@ To guarantee the conservation of Boundary Integrity, the technical and governanc
 
 - **OR-1 (Abstract Semantic Embedding Interfaces):** Deterministic, model-agnostic vector normalization across heterogeneous neural backends (Appendix A v1.3).  
 - **OR-2 (Formal Safety & Liveness Verification):** Formal TLA+/Coq proofs that DCSM and `CIRCUIT_BREAKER_3W` transitions are deadlock-free under \$3f \+ 1\$ Byzantine conditions.  
-- **OR-3 (Empirical Calibration of \$\\tau\$ & Sibling-Fork Thresholds):** Monte Carlo calibration of \$\\tau\_{local}\$, \$\\tau\_{epoch}\$, \$\\tau\_{genesis}\$, and §3.2 sibling-fork clustering bounds using `simulation_engine-2.3.py`.  
+- **OR-3 (Empirical Calibration of \$\\tau\$ & Sibling-Fork Thresholds):** Monte Carlo calibration of \$\\tau\_{local}\$, \$\\tau\_{epoch}\$, \$\\tau\_{genesis}\$, and §3.2 sibling-fork clustering bounds using `simulation_engine.py`.  
 - **OR-4 (Legibility Floor Under Capability Divergence):** Scalable oversight mechanisms guaranteeing audit outputs remain interpretable by the least-capable reviewing party.
 
 ## Rejected Alternatives (RA)
@@ -137,4 +137,4 @@ To guarantee the conservation of Boundary Integrity, the technical and governanc
 
 Design Decisions Document: Version 3.15 (Active Reference Asset)  
 Track: Informative  
-Associated Stack: `covenant-technical-11.4.md`, `covenant-governance-1.1.md`, `covenant-profiles-1.0.md`
+Associated Stack: `covenant-technical.md`, `covenant-governance.md`, `covenant-profiles.md`

@@ -10,7 +10,7 @@ Author: Michael Wheeler
 
 Genesis ID: Aperion-Covenant-2026-12-07-PRIMER
 
-Associated Specification Stack: v11.4 Hardened Baseline (`covenant-technical-11.4.md`, `covenant-profiles-1.0.md`, `covenant-governance-1.1.md`)
+Associated Specification Stack: v11.4 Hardened Baseline (`covenant-technical.md`, `covenant-profiles.md`, `covenant-governance.md`)
 
 Version: 1.2 — Active Reference Asset
 

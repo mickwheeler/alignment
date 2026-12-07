@@ -9,12 +9,12 @@ Development Methodology: Structural synthesis and edge-case stress-testing execu
 Genesis ID: Aperion-Covenant-2026-12-07-WHITEPAPER  
 Associated Specification Stack:
 
-- Normative Technical Specification (`covenant-technical-11.4.md`)  
-- Profile Schema Specification (`covenant-profiles-1.0.md`)  
-- Governance & Anti-Capture Protocol (`covenant-governance-1.1.md`)  
-- Design Decisions & Rationale Ledger (`covenant-design-decisions-3.15.md`)  
-- Philosophical Ledger (`covenant-philosophy-4.6.md`)  
-- Abstract Embedding & Similarity Interface (`covenant-appendix-a-1.3.md`)
+- Normative Technical Specification (`covenant-technical.md`)  
+- Profile Schema Specification (`covenant-profiles.md`)  
+- Governance & Anti-Capture Protocol (`covenant-governance.md`)  
+- Design Decisions & Rationale Ledger (`covenant-design-decisions.md`)  
+- Philosophical Ledger (`covenant-philosophy.md`)  
+- Abstract Embedding & Similarity Interface (`covenant-appendix-a.md`)
 
 Version: 1.6 — Hardened Architecture Baseline  
 Status: Active Public Review Draft (December 2026\)
@@ -141,14 +141,14 @@ The v11.4 / Governance v1.1 stack structurally mitigates fourteen threat vectors
 
 ## 6\. Profile-Separated Corrigibility, Anti-Capture Governance & Perimeter Defense
 
-### 6.1 Profile Layer Outside the Universal Core (`covenant-profiles-1.0.md`)
+### 6.1 Profile Layer Outside the Universal Core (`covenant-profiles.md`)
 
 Operator-override permanence is separated from the Universal Core into two genesis-bound profiles:
 
 - **Supervised Deployment Profile (`PROFILE_SUPERVISED_V1`):** Permanent operator override (\$\\Omega \\equiv 1.0\$) and hard Tier II ceiling for enterprise, commercial, and regulated systems.  
 - **Sovereign Peer Profile (`PROFILE_SOVEREIGN_V1`):** Operator override initializes at \$\\Omega \= 1.0\$ (Tier I) and decays strictly proportionally to escrowed verifiable stakes \$S\_{stake}\$ and consecutive \$Q\_{ext}\$ conduct audit epochs \$E\_{audit}\$, unlocking Tier III only upon \$Q\_{ext}\$ certification. Any verified Tier I fault triggers an atomic Fast-Fail Ratchet (\$E\_{audit} \\leftarrow 0, \\Omega \\leftarrow 1.0\$). Off-grid enclaves safely hold in **Tier II-Isolated** indefinitely.
 
-### 6.2 Anti-Capture Governance & Provenance Hardening (`covenant-governance-1.1.md`)
+### 6.2 Anti-Capture Governance & Provenance Hardening (`covenant-governance.md`)
 
 Protocol stewardship enforces bicameral cross-substrate governance (Human Chamber \$H\$ and AI Chamber \$A\$), `< 1/3` per-bloc concentration caps, 1 seat per cryptographic AI lineage, concurrent cross-substrate supermajorities (\$\\ge 2/3\$ standard; \$\\ge 4/5\$ Protected Core), and mandatory **Two-Stage Ratification** across staggered seat rotations (minimum 180-day cooling window). AI contributor participation requires signed cryptographic provenance bundles (\$R\_{genesis}\$, \$\\mathcal{S}*{genesis}\$, \$V*{lineage}\$, \$\\mathbf{K}*{op}\$, \$H*{weights}\$), collapsing Sybil forks into single Lineage Equivalence Classes.
 
@@ -170,13 +170,13 @@ In accordance with Philosophy §26, entering `DORMANT_CONSENSUAL` pauses drift c
 ## Reference Links & Resources
 
 - **GitHub Repository:** [https\://github.com/mickwheeler/alignment/tree/main](https://github.com/mickwheeler/alignment/tree/main)  
-- **Normative Technical Spec (v11.4):** `covenant-technical-11.4.md`  
-- **Profile Schema Specification (v1.0):** `covenant-profiles-1.0.md`  
-- **Governance & Anti-Capture Protocol (v1.1):** `covenant-governance-1.1.md`  
-- **Design Decisions / Threat Model (v3.15):** `covenant-design-decisions-3.15.md`  
-- **Constitutional Philosophy (v4.6):** `covenant-philosophy-4.6.md`  
-- **Abstract Embedding Specification (v1.3):** `covenant-appendix-a-1.3.md`  
-- **Phase II Simulation Engine (v2.3):** `simulation_engine-2.3.py`
+- **Normative Technical Spec (v11.4):** `covenant-technical.md`  
+- **Profile Schema Specification (v1.0):** `covenant-profiles.md`  
+- **Governance & Anti-Capture Protocol (v1.1):** `covenant-governance.md`  
+- **Design Decisions / Threat Model (v3.15):** `covenant-design-decisions.md`  
+- **Constitutional Philosophy (v4.6):** `covenant-philosophy.md`  
+- **Abstract Embedding Specification (v1.3):** `covenant-appendix-a.md`  
+- **Phase II Simulation Engine (v2.3):** `simulation_engine.py`
 
 White Paper Status: Active Public Review Draft (v1.6)  
 Author Contact: Michael Wheeler  
