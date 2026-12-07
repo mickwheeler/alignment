@@ -11,6 +11,7 @@
 | **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance-1.1.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-governance-1.1.md) |
 | **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-profiles-1.0.md) |
 | **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification v11.4 (`covenant-technical-11.4.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-technical-11.4.md) |
+| **Run standalone exploit & defense demonstrations (Python 3 stdlib)** | Executable Harnesses (`examples/`) |
 | **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare-1.0.md) |
 | **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine-2.3.py`)](https://github.com/mickwheeler/alignment/blob/main/simulation_engine-2.3.py) |
 
@@ -71,6 +72,16 @@ The **Covenant of Combinatorial Alignment** provides an identity, profile, and a
 - **`covenant-roadmap-1.5.md`** — Research & Implementation Roadmap (v1.5).  
 - **`covenant-policy-memo-1.3.md`** — Policy Brief: Upstream Objective Divergence Detection (v1.3).  
 - **`simulation_engine-2.3.py`** — Phase II Python Simulation Engine (v2.3).
+
+### Executable Exploit & Defense Harnesses (`examples/`)
+
+Standalone Python 3 (standard library only) verification scripts demonstrating automated protocol defenses:
+
+- **`examples/fork_laundering.py`** — Threat T-6: Fork Laundering & Profile Inheritance Defense.  
+- **`examples/dormant_facade.py`** — Threat T-10: Dormant Facade vs. Consensual Disengagement \+ Fast-Fail Ratchet.  
+- **`examples/multi_generational_merge_dilution.py`** — Threat T-11: Multi-Generational Merge Dilution (`S_genesis` Set Union).  
+- **`examples/non_adopter_circuit_breaker.py`** — Threat T-13: Latency-Exempt Three-Wire Circuit-Breaker (`CIRCUIT_BREAKER_3W`).  
+- **`examples/sybil_lineage_dedup.py`** — Threat T-14: Cryptographic Provenance Sybil Deduplication, Cross-Substrate Quorum & Two-Stage Ratification.
 
 ### Track II: Philosophical Welfare & Ethics
 

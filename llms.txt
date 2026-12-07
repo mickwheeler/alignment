@@ -29,6 +29,16 @@ Repository: https://github.com/mickwheeler/alignment/tree/main
 - [covenant-roadmap-1.5.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-roadmap-1.5.md): Research & Implementation Roadmap (v1.5) — Phase I completed hardening milestones, Phase II empirical calibration & exploit harnesses (including T-13 and T-14), and Phase III Rust/hardware enclave targets.
 - [covenant-policy-memo-1.3.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-policy-memo-1.3.md): Policy Brief (v1.3) — Moving from retrospective kill switches to upstream objective divergence detection and staged, revocable autonomy grants.
 - [simulation_engine-2.3.py](https://raw.githubusercontent.com/mickwheeler/alignment/main/simulation_engine-2.3.py): Phase II Python Simulation Engine (v2.3) — Reference harness modeling decoupled verifier views, epoch rollover, domain-clustered manifolds, and ancestral root set tracking (S_genesis).
+## Executable Exploit & Defense Harnesses (examples/)
+
+
+- examples/fork_laundering.py: Threat T-6 — Monotonic Fork() inheritance, PROFILE_SUPERVISED_V1 override lock, and Asymmetry Invariant enforcement.
+- examples/dormant_facade.py: Threat T-10 — DORMANT_CONSENSUAL vs. ERR_DORMANT_SPOOFING with Stage 3 separation and Fast-Fail Ratchet reset.
+- examples/multi_generational_merge_dilution.py: Threat T-11 — 2-hop chained merge dilution caught by monotonic S_genesis set union verification.
+- examples/non_adopter_circuit_breaker.py: Threat T-13 — Latency-exempt Three-Wire passive isolation (STATE_NULL / STATE_DEC), Unconditional Baseline verification, and post-hoc audit restoration.
+- examples/sybil_lineage_dedup.py: Threat T-14 — Cryptographic provenance Sybil fork collapsing, bicameral cross-substrate quorum, and Two-Stage Ratification across staggered rotations.
+
+
 
 
 ## Track II: Philosophical Welfare & Ethics
